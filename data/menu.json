@@ -1,0 +1,293 @@
+{
+  "popular": [
+    "Z XL Burger",
+    "Z Burger",
+    "Z XXL Burger",
+    "Cheeseburger",
+    "Mushroom Burger",
+    "Coca-Cola Zero Sugar (33 cl.)"
+  ],
+  "categories": [
+    {
+      "title": "Fırsat Menüleri",
+      "prods": [
+        {
+          "name": "2'Li Z Burger Menü",
+          "price": "1.600 TL",
+          "desc": "2 Adet Z Burger ((120 gr.) dana köfte, (50 gr.) bonfile, füme, cheddar peyniri, karamelize soğan) + 8 Adet Soğan Halkası + İçecek (1 L.)",
+          "img": "2Li Z Burger Menü.jpg"
+        },
+        {
+          "name": "Menü 1",
+          "price": "1.400 TL",
+          "desc": "Müdavim Burger + Hot Chili Burger + Soğan Halkası (8 Adet) + İçecek (1 L.)",
+          "img": "Menü 1.jpg"
+        },
+        {
+          "name": "2'li Cheeseburger Menü",
+          "price": "1.200 TL",
+          "desc": "2 Adet Cheeseburger (150 gr. burger köftesi, karamelize soğan, cheddar peyniri. Karışık patates kızartması ile) + 8 Adet Soğan Halkası + İçecek (1 L.)",
+          "img": "2li Cheeseburger Menü.jpg"
+        },
+        {
+          "name": "2'li Z Burger Mushroom Menü",
+          "price": "1.300 TL",
+          "desc": "Z Burger (120 gr. dana köfte, 50 gr. bonfile, füme, cheddar peyniri, karamelize soğan, burger sos, chedar sos. Patates kızartması ile) + Mushroom Burger (120 gr. dana köfte, karamelize soğan, karamelize mantar, cheddar peyniri, burger sos, chedar sos. Patates kızartması ile) + 8 Adet Soğan Halkası + İçecek (1 L.)",
+          "img": "2li Z Burger Mushroom Menü.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Burgerler",
+      "prods": [
+        {
+          "name": "Z Burger",
+          "price": "750 TL",
+          "desc": "120 gr. dana burger köftesi, 50 gr. dana bonfile, füme, karamelize soğan, cheddar peyniri. Karışık patates kızartması ile",
+          "img": "Z Burger.jpg"
+        },
+        {
+          "name": "Cheeseburger",
+          "price": "620 TL",
+          "desc": "120 gr. dana burger köftesi, karamelize soğan, cheddar peyniri. Karışık patates kızartması ile",
+          "img": "Cheeseburger.jpg"
+        },
+        {
+          "name": "Mushroom Burger",
+          "price": "675 TL",
+          "desc": "120 gr. dana burger köftesi, karamelize soğan, karamelize mantar, cheddar peyniri. Karışık patates kızartması ile",
+          "img": "Mushroom Burger.jpg"
+        },
+        {
+          "name": "Lokum Burger",
+          "price": "900 TL",
+          "desc": "100 gr. dana bonfile parçaları, iceberg marul, domates, karamelize soğan, cheddar peyniri. Karışık patates kızartması ile",
+          "img": "Lokum Burger.jpg"
+        },
+        {
+          "name": "Z XL Burger",
+          "price": "800 TL",
+          "desc": "2 adet 120 gr. dana burger köftesi, karamelize soğan, cheddar peyniri. Karışık patates kızartması ile",
+          "img": "Z XL Burger.jpg"
+        },
+        {
+          "name": "Müdavim Burger",
+          "price": "700 TL",
+          "desc": "120 gr. dana burger köftesi, 60 gr. kavurma, karamelize soğan, cheddar peyniri. Karışık patates kızartması ile",
+          "img": "Müdavim Burger.jpg"
+        },
+        {
+          "name": "Z XXL Burger",
+          "price": "1.100 TL",
+          "desc": "3 Adet 125 gr. Dana Köfte, karamelize soğan, cheddar peyniri, patates kızartması",
+          "img": "Z XXL Burger.jpg"
+        },
+        {
+          "name": "Hot Chili Burger",
+          "price": "625 TL",
+          "desc": "120 gr. dana burger köfte, karamilize soğan, acı sos, acılı mayonez, kibrit patates, cheddar peyniri, burger sos, cheddar sos. Patates kızartması ile",
+          "img": "Hot Chili Burger.jpg"
+        },
+        {
+          "name": "BBQ Burger",
+          "price": "665 TL",
+          "desc": "120 gr. dana köfte, chedar peynir, ıceberg, domates, turşu, bbq sos",
+          "img": "BBQ Burger.jpg"
+        },
+        {
+          "name": "Mix Burger",
+          "price": "750 TL",
+          "desc": "120 gr. dana köfte, kibrit patates, 50 gr. kavurma, cheddar peyniri, füme, pastırma, acılı mayonez, burger sos, cheddar sos. Karışık patates kızartması ile",
+          "img": "Mix Burger.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Tavuk Burgerler",
+      "prods": [
+        {
+          "name": "Tavuk Burger",
+          "price": "670 TL",
+          "desc": "(130 gr.) cajun baharatlı tavuk burger, marul, turşu, burger sos, cheddar sos. Patates kızartması ile",
+          "img": "Tavuk Burger.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Atıştırmalıklar",
+      "prods": [
+        {
+          "name": "Patates Kızartması",
+          "price": "150 TL",
+          "desc": "Dilimlenmiş patateslerin kızartılarak servis edildiği bir atıştırmalıktır.",
+          "img": "Patates Kızartması.jpg"
+        },
+        {
+          "name": "Baharatlı Patates Kızartması",
+          "price": "155 TL",
+          "desc": "Dilimlenmiş patateslerin kızartılıp baharatlandırılarak servis edildiği bir atıştırmalıktır.",
+          "img": "Baharatlı Patates Kızartması.jpg"
+        },
+        {
+          "name": "Cheddarlı Patates Kızartması",
+          "price": "200 TL",
+          "desc": "Dilimlenmiş patateslerin kızartılıp cheddar peyniri ile servis edildiği bir atıştırmalıktır.",
+          "img": "Cheddarlı Patates Kızartması.jpg"
+        },
+        {
+          "name": "Soğan Halkası (10 Adet)",
+          "price": "170 TL",
+          "desc": "İnce dilimlenmiş soğanların kızartılarak çıtır hale getirildiği bir atıştırmalıktır.",
+          "img": "Soğan Halkası (10 Adet).jpg"
+        },
+        {
+          "name": "Tenders Tavuk (3 Parça)",
+          "price": "180 TL",
+          "desc": "3 parça",
+          "img": "Tenders Tavuk (3 Parça).jpg"
+        },
+        {
+          "name": "Tavuk Nugget (10 Adet)",
+          "price": "165 TL",
+          "desc": "10 adet",
+          "img": "Tavuk Nugget (10 Adet).jpg"
+        }
+      ]
+    },
+    {
+      "title": "İçecekler",
+      "prods": [
+        {
+          "name": "Coca-Cola (33 cl.)",
+          "price": "85 TL",
+          "desc": "Kutu içecek",
+          "img": "Coca-Cola (33 cl.).jpg"
+        },
+        {
+          "name": "Coca-Cola Zero Sugar (33 cl.)",
+          "price": "85 TL",
+          "desc": "Kutu içecek",
+          "img": "Coca-Cola Zero Sugar (33 cl.).jpg"
+        },
+        {
+          "name": "Fanta (33 cl.)",
+          "price": "85 TL",
+          "desc": "Kutu içecek",
+          "img": "Fanta (33 cl.).jpg"
+        },
+        {
+          "name": "Sprite (33 cl.)",
+          "price": "85 TL",
+          "desc": "Kutu içecek",
+          "img": "Sprite (33 cl.).jpg"
+        },
+        {
+          "name": "Fuse Tea Şeftali (33 cl.)",
+          "price": "85 TL",
+          "desc": "Kutu içecek",
+          "img": "Fuse Tea Şeftali (33 cl.).jpg"
+        },
+        {
+          "name": "Fuse Tea Mango (33 cl.)",
+          "price": "85 TL",
+          "desc": "Kutu içecek",
+          "img": "Fuse Tea Mango (33 cl.).jpg"
+        },
+        {
+          "name": "Limonata (33 cl.)",
+          "price": "80 TL",
+          "desc": "Limon suyu, şeker ve su ile hazırlanan içecektir.",
+          "img": "Limonata (33 cl.).jpg"
+        },
+        {
+          "name": "Ayran (17 cl.)",
+          "price": "70 TL",
+          "desc": "Küçük boy",
+          "img": "Ayran (17 cl.).jpg"
+        },
+        {
+          "name": "Beypazarı Maden Suyu (20 cl.)",
+          "price": "60 TL",
+          "desc": "Cam şişe",
+          "img": "Beypazarı Maden Suyu (20 cl.).jpg"
+        },
+        {
+          "name": "Su (50 cl.)",
+          "price": "25 TL",
+          "desc": "Pet şişe",
+          "img": "Su (50 cl.).jpg"
+        },
+        {
+          "name": "Coca-Cola (1 L.)",
+          "price": "150 TL",
+          "desc": "Pet şişe",
+          "img": "Coca-Cola (1 L.).jpg"
+        },
+        {
+          "name": "Fuse Tea (1 L.)",
+          "price": "150 TL",
+          "desc": "Pet şişe",
+          "img": "Fuse Tea (1 L.).jpg"
+        }
+      ]
+    },
+    {
+      "title": "Soslar",
+      "prods": [
+        {
+          "name": "Ranch Sos",
+          "price": "15 TL",
+          "desc": "Paket olarak servis edilmektedir.",
+          "img": "Ranch Sos.jpg"
+        },
+        {
+          "name": "Cheddar Sos",
+          "price": "15 TL",
+          "desc": "Paket olarak servis edilmektedir.",
+          "img": "Cheddar Sos.jpg"
+        },
+        {
+          "name": "Acı Sos",
+          "price": "15 TL",
+          "desc": "Paket olarak servis edilmektedir.",
+          "img": "Acı Sos.jpg"
+        },
+        {
+          "name": "Ballı Hardal",
+          "price": "15 TL",
+          "desc": "Paket olarak servis edilmektedir.",
+          "img": "Ballı Hardal.jpg"
+        },
+        {
+          "name": "BBQ Sos",
+          "price": "15 TL",
+          "desc": "Paket olarak servis edilmektedir.",
+          "img": "BBQ Sos.jpg"
+        },
+        {
+          "name": "Acılı Mayonez",
+          "price": "20 TL",
+          "desc": "Paket olarak servis edilmektedir.",
+          "img": "Acılı Mayonez.jpg"
+        },
+        {
+          "name": "Sarımsaklı Mayonez",
+          "price": "15 TL",
+          "desc": "Paket olarak servis edilmektedir.",
+          "img": "Sarımsaklı Mayonez.jpg"
+        }
+      ]
+    },
+    {
+      "title": "Poşet",
+      "prods": [
+        {
+          "name": "Poşet",
+          "price": "1 TL",
+          "desc": "Çevre Kanunu kapsamında yapılan değişiklikle her bir plastik poşetin tüketicilere 1 TL fiyat karşılığı satılması Çevre, Şehircilik ve İklim Değişikliği Bakanlığı tarafından zorunlu hale getirilmiştir. Plastik poşet talep etmeniz halinde ürünü sepete eklemeniz gerekmektedir. Sepete eklenen her bir plastik poşet için ilgili bedel tarafınızdan tahsil edilecektir.",
+          "img": "Poşet.jpg"
+        }
+      ]
+    }
+  ]
+}
